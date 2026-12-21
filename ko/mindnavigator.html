@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="canonical" href="https://mindbebop.com/ko/mindnavigator.html">
+
+<link rel="alternate" hreflang="en" href="https://mindbebop.com/mindnavigator.html">
+<link rel="alternate" hreflang="ja" href="https://mindbebop.com/jp/mindnavigator.html">
+<link rel="alternate" hreflang="de" href="https://mindbebop.com/de/mindnavigator.html">
+<link rel="alternate" hreflang="ko" href="https://mindbebop.com/ko/mindnavigator.html">
+<link rel="alternate" hreflang="fr" href="https://mindbebop.com/fr/mindnavigator.html">
+<link rel="alternate" hreflang="es" href="https://mindbebop.com/es/mindnavigator.html">
+<link rel="alternate" hreflang="pt-BR" href="https://mindbebop.com/pt-br/mindnavigator.html">
+<link rel="alternate" hreflang="x-default" href="https://mindbebop.com/mindnavigator.html">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="description" content="MindNavigator(기존 MindEntry)는 마음을 위한 GPS입니다. 시작 위치를 설정하고 Mental Destination을 선택한 뒤 멘탈 스텝을 한 번에 하나씩 따라가며 경로를 조정할 수 있습니다.">
+<meta name="keywords" content="MINDBEBOP, MindNavigator, MindEntry, 마음을 위한 GPS, 멘탈 내비게이션, Mental Background OS, Mental Background Detox, 멘탈 스텝, 상태 유지형 멘탈 스텝(Stateful Mental Steps), 적응형 내비게이션(Adaptive Navigation), 시작 위치, Point A, 현재 위치, Mental Destination, Point B, 다음 행동, The First Move, 시작하기, 반복되는 생각, MindFlipOut, 관찰자 모드, 미러 모드, 멘탈 스텝 저장 및 실행, MindBackyard, 생각 공간, 생각 블록 만들기, MindAnchor, MindBlank">
+<meta name="author" content="MINDBEBOP">
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="MindNavigator — 마음을 위한 GPS">
+<meta property="og:description" content="지금 있는 곳에서 시작하고 Mental Destination을 선택한 뒤 다음 행동을 찾아보세요. MindFlipOut 스텝에서 관찰자 모드나 미러 모드를 사용하거나 MindBackyard에서 생각이 머물 자리를 마련할 수 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mindbebop.com/ko/mindnavigator.html">
+<meta property="og:image" content="https://mindbebop.com/image/MB_LOGO_V5_1024.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MindNavigator — 마음을 위한 GPS">
+<meta name="twitter:description" content="가고 싶은 곳을 선택하고 멘탈 스텝을 한 번에 하나씩 따라가 보세요. 시작하기 어렵게 느껴질 때 The First Move는 지금 할 수 있는 작은 행동을 찾도록 도와줍니다.">
+<meta name="twitter:image" content="https://mindbebop.com/image/MB_LOGO_V5_1024.png">
+
+<title>MindNavigator — 마음을 위한 GPS | MINDBEBOP</title>
+
+
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/index.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mindbebop.com/#organization",
+      "name": "MINDBEBOP",
+      "url": "https://mindbebop.com/",
+      "logo": "https://mindbebop.com/image/MB_LOGO_V5_1024.png"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mindbebop.com/ko/mindnavigator.html#webpage",
+      "url": "https://mindbebop.com/ko/mindnavigator.html",
+      "name": "MindNavigator — 마음을 위한 GPS",
+      "description": "MINDBEBOP의 마음을 위한 GPS, MindNavigator(기존 MindEntry)를 만나 보세요. 시작 위치와 Mental Destination을 선택하고 멘탈 스텝을 만들고 따라가면서 경로를 조정하고, Mental Background OS를 통해 다른 MINDBEBOP 앱과 연결할 수 있습니다.",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://mindbebop.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://mindbebop.com/mindnavigator.html#softwareapplication"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mindbebop.com/mindnavigator.html#softwareapplication",
+      "name": "MindNavigator",
+      "alternateName": "MindEntry",
+      "url": "https://mindbebop.com/ko/mindnavigator.html",
+      "description": "마음을 위한 GPS. 기존 MindEntry인 MindNavigator는 MINDBEBOP의 중심에 있는 멘탈 내비게이션 앱입니다. 시작 위치(Point A)를 기록하고 Mental Destination(Point B)을 선택한 다음 현재 위치에서 다음 행동을 시작하세요. 현실에서의 행동과 지원되는 MINDBEBOP 도구를 결합한 멘탈 스텝을 만들고 실행하고 공유하고 가져오고 다시 사용할 수 있습니다. 상황이 바뀌면 경로나 목적지를 조정할 수 있습니다. 멘탈 스텝 세트는 가능한 경로이지 의무가 아닙니다.",
+      "applicationCategory": "LifestyleApplication",
+      "applicationSubCategory": "멘탈 내비게이션",
+      "operatingSystem": "iOS",
+      "image": "https://mindbebop.com/image/MB_ME_Icon_1024-rounded.png",
+      "screenshot": [
+        "https://mindbebop.com/image/MindEntry_1of2.png",
+        "https://mindbebop.com/image/MindEntry_2of2.png"
+      ],
+      "publisher": {
+        "@id": "https://mindbebop.com/#organization"
+      },
+      "installUrl": "https://apps.apple.com/app/id6760157253",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6760157253",
+        "description": "멘탈 스텝의 생성, 편집, 공유, 가져오기 및 수동 실행은 무료입니다. 선택 사항인 MINDBEBOP Access로 추가 기능을 이용할 수 있습니다."
+      },
+      "featureList": [
+        "멘탈 내비게이션: 시작 위치(Point A)를 기록하고 Mental Destination(Point B)을 선택한 다음 멘탈 스텝을 따라 목적지로 나아갑니다. 진행하는 동안 경로와 목적지를 변경할 수 있습니다.",
+        "현재 위치와 다음 행동: 내비게이션 중 현재 어디에 있는지 확인하고 현재 위치에서 가능한 가장 작은 행동을 찾습니다.",
+        "시작 위치: 시작할 때 자신의 상황을 기록하거나 이전에 저장한 시작 위치를 사용합니다.",
+        "멘탈 스텝: 멘탈 스텝 세트를 만들고 편집하고 실행하고 공유하고 가져오고 다시 사용할 수 있습니다. 지침, 질문, 선택지, 직접 작성한 스텝, 현실에서의 행동, 지원되는 MINDBEBOP 앱에서의 활동을 결합할 수 있습니다.",
+        "한 번에 한 스텝씩: 전체 경로를 한꺼번에 의식하지 않고 멘탈 스텝 세트를 따라갈 수 있습니다. 세트는 가능한 경로이지 끝까지 완료해야 하는 의무가 아닙니다.",
+        "나중에 계속하기(Continue Later): 진행 중인 내비게이션을 일시 중지하고 멈춘 곳에서 다시 시작할 수 있습니다.",
+        "멘탈 스텝 공유 및 가져오기: QR 코드 또는 간결한 MER1 텍스트를 통해 세트를 공유하고 가져올 수 있습니다.",
+        "적응형 내비게이션(Adaptive Navigation): 현재 위치가 바뀌면 경로를 변경하거나 다른 MINDBEBOP 도구를 사용하거나 다음 행동의 규모를 줄이거나 새로운 Mental Destination을 선택할 수 있습니다.",
+        "Hallway Mode: 멘탈 스텝 사이에 MindBackyard의 무한 복도를 지나 다음 문을 찾아 열고 계속 진행합니다.",
+        "상태 유지형 멘탈 스텝(Stateful Mental Steps): 진행 중인 내비게이션에서 입력한 응답을 사용해 지원되는 멘탈 스텝을 현재 상황에 맞게 조정합니다. 실행 중 입력한 응답은 기기에 남으며 원본 세트에 다시 기록되지 않습니다.",
+        "The First Move: 시작하기 어렵게 느껴질 때 가능한 가장 작은 행동을 찾도록 돕는 멘탈 스텝을 따라갑니다. 목표는 과제 완료가 아니라 움직이기 시작하는 것입니다.",
+        "The First Move 연동: MindShoutOut에서 다시 돌아온 생각이나 MindBackOut의 First Move Unlock 세션 등 지원되는 MINDBEBOP 흐름에서 The First Move를 사용합니다.",
+        "멘탈 스텝 중 앱 차단: MindBackOut을 사용하여 내비게이션의 지원되는 구간에서 선택한 앱을 일시적으로 제한합니다. 설정은 해당 멘탈 스텝 세트에 속하며 보호가 종료되면 해당 제한이 해제됩니다.",
+        "생각 블록 연동: MindBackyard의 생각 공간에 있는 생각 블록을 하나 이상의 저장된 멘탈 스텝 세트와 연결하고, 연결된 세트를 선택하여 MindNavigator에서 시작합니다.",
+        "멘탈 스텝 중 생각 블록 만들기: MindBackyard 스텝에서 열기 위치를 생각 공간으로 설정하고 생각 블록 만들기를 활성화합니다. 현재 생각을 단일 블록으로 전송하거나 관련 메모를 각자의 역할을 유지한 채 함께 전송할 수 있습니다. 전송할 생각이 없다면 MindBackyard를 열기 전에 작성할 수 있습니다.",
+        "MindAnchor: 멘탈 내비게이션 중 의미 있는 지점에 도달했을 때 그 도달과 관련된 사진, 단어 또는 기타 지원되는 기록을 선택적으로 간직할 수 있습니다.",
+        "MindBlank: 지원되는 상황에서 MINDBEBOP과 적극적으로 상호 작용하지 않았던 시간을 수동적으로 살펴볼 수 있습니다. 점수나 진단, 마음속 내용을 측정하는 지표가 아니며 멘탈 스텝이 실행되는 동안에는 표시되지 않습니다.",
+        "Blank Map: MindBlank 시간대를 시각적으로 표현합니다. 주변의 시각적 노이즈를 자신의 멘탈 상태에 관한 정보로 해석할 필요는 없습니다.",
+        "MindPreCog: 선택한 시간이나 지원되는 이벤트에 맞춰 아침, 취침 시간, 매주 또는 이벤트 기반의 간단한 알림을 받을 수 있습니다. 캘린더 기반 알림을 통해 선택한 회의, 업무 시간 또는 사교 활동 전에 MindZoneOut을 열 수도 있습니다. MindPreCog는 예측이나 분석 기능이 아닙니다.",
+        "온디바이스 인텔리전스: 기기에서 이용할 수 있는 경우 Apple의 온디바이스 언어 모델을 사용해 간단한 텍스트 분류나 멘탈 스텝 설명 등 지원되는 도움을 받을 수 있습니다. 이러한 모델을 사용하면 생각의 내용을 외부 모델에서 처리하기 위해 MINDBEBOP으로 전송하지 않고 기기에서 처리합니다.",
+        "MindFlipOut 연동: 멘탈 스텝에 MindFlipOut을 포함하여 다른 관점을 탐색합니다. 지원되는 관찰자 모드와 미러 모드 스텝에서는 선택한 모드에 맞는 표현을 사용합니다. 두 모드는 바딤 젤란드의 저서 『여사제 타프티』에서 영감을 얻었습니다.",
+        "멘탈 스텝 저장 및 실행: MindFlipOut에서 응답을 저장할 때 선택한 저장된 세트를 직접 시작하고, 저장한 메모를 현재 생각으로 사용합니다.",
+        "MindShoutOut 연동: 멘탈 내비게이션에 MindShoutOut을 포함해 생각이 다시 돌아올 다른 시간을 지정할 수 있습니다.",
+        "MindZoneOut 연동: 멘탈 스텝에 MindZoneOut을 포함하여 의도적으로 자극을 줄인 환경에서 시간을 보낼 수 있습니다.",
+        "MindBackOut 연동: 선택한 디지털 방해 요소와 일시적으로 거리를 둡니다. 호환되는 멘탈 스텝 중 앱 차단 보호도 포함됩니다.",
+        "MindEaseOut 연동: 멘탈 내비게이션의 일부로 지원되는 시간 기반의 내려놓기 기능을 사용합니다.",
+        "MindBackyard 연동: 멘탈 스텝에 무한 복도 또는 생각 공간을 포함해 공간적 움직임과 생각과의 관계를 탐색할 수 있습니다.",
+        "MINDBEBOP 앱 간 연동: 기기에 설치된 지원되는 MINDBEBOP 앱을 통해 멘탈 내비게이션을 계속 진행합니다. 필요한 앱이 설치되지 않은 경우 MindNavigator가 설치 과정을 안내할 수 있습니다.",
+        "MINDBEBOP Access: 멘탈 스텝의 생성, 편집, 공유, 가져오기 및 수동 실행은 무료입니다. 선택 사항인 MINDBEBOP Access를 이용하면 멘탈 스텝 저장 용량 확장, 정리, 일정 설정, 다중 실행, 최근 기록, Mind Detox 멘탈 스텝, 지원되는 AI 경로 안내 기능을 사용할 수 있습니다.",
+        "Cross-Dimensional Handshake: 지원되는 MINDBEBOP 이벤트를 외부 세계와 연결합니다. MINDBEBOP 앱 간 이동과 통신은 대부분 기기 내에서 이루어집니다.",
+        "MindEvent: Cross-Dimensional Handshake의 수신 방향을 통해 외부 세계의 지원되는 이벤트가 MINDBEBOP에 들어올 수 있습니다.",
+        "발신 Cross-Dimensional Handshake: 지원되는 멘탈 스텝의 수명 주기 이벤트를 구조화된 메타데이터 형태로 사용자가 명시적으로 설정한 외부 HTTPS 대상으로 전송합니다. 발신 통신은 생각이 아니라 이벤트를 전송하며 사용자가 작성한 텍스트를 포함하지 않습니다.",
+        "개인정보 보호를 고려한 설계: 멘탈 스텝, Mental Destination, MindAnchor, 실행 중 입력한 응답, 메모 및 사용자가 만든 기타 생각 관련 콘텐츠는 발신 Cross-Dimensional Handshake를 통해 전송되지 않습니다. 명시적인 공유 및 내보내기는 사용자가 직접 시작하는 별도의 동작입니다."
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://mindbebop.com/ko/mindnavigator.html#webpage"
+      }
+    }
+  ]
+}
+</script>
+
+
+</head>
+
+<body>
+
+<div class="mb-nav">
+<header class="mb-header">
+  <a class="mb-brand" href="index.html">
+    <img src="../image/MB_LOGO_V5_1024.png"
+         data-light="../image/MB_LOGO_V5_1024.png"
+         data-dark="../image/MB_LOGO_V5_1024_INV.png"
+         alt="MINDBEBOP logo">
+    <span class="mb-brand-name">MINDBEBOP</span>
+    <span class="mb-brand-tagline">Mental Background Detox</span>
+  </a>
+
+    <a class="mb-support" href="support.html">
+    ♡ MINDBEBOP 후원하기
+    </a>
+
+  <button class="mb-hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mb-menu">
+    <span class="mb-open">☰</span>
+    <span class="mb-close">×</span>
+  </button>
+</header>
+
+<div class="lang-switch">
+    <a href="/mindnavigator.html">English</a>
+    <a href="/jp/mindnavigator.html">日本語</a>
+    <a href="/de/mindnavigator.html">Deutsch</a>
+    <a href="/ko/mindnavigator.html" aria-current="true">한국어</a>
+    <a href="/fr/mindnavigator.html">Français</a>
+    <a href="/es/mindnavigator.html">Español</a>
+    <a href="/pt-br/mindnavigator.html">Português (Brasil)</a>
+    </div>
+
+<nav id="mb-menu" class="mb-menu" aria-hidden="true">
+  <div class="mb-menu-main">
+    <!-- START HERE -->
+    <div class="mb-dropdown">
+        <a href="#" class="mb-parent">여기서 시작하기</a>
+      <div class="mb-submenu">
+<a href="welcome.html">환영합니다</a>
+<a href="about-mindbebop.html">MINDBEBOP 소개</a>
+<a href="where-do-i-start.html">어디서 시작하면 될까요?</a>
+<a href="how-it-works.html">작동 원리</a>
+<a href="thought-noise.html">생각 노이즈</a>
+<a href="two-elements-one-gaze.html">두 요소. 하나의 시선.</a>
+<a href="why-is-my-mind-still-there.html">왜 내 마음은 아직 그곳에 있을까?</a>
+<a href="everyday-moments.html">일상의 순간들</a>
+      </div>
+    </div>
+
+<!-- APPS -->
+<div class="mb-dropdown">
+  <a href="#" class="mb-parent">앱</a>
+  <div class="mb-submenu">
+    <div class="submenu-group-label">— 멘탈 내비게이션 —</div>
+    <a href="mindnavigator.html" class="app-name" aria-current="page">Mind<strong>Navigator</strong></a>
+    <a href="mindnavigatorbiz.html" class="app-name">Mind<strong>Navigator</strong>Biz</a>
+
+    <div class="submenu-group-label">— 생각 관리 —</div>
+    <a href="mindflipout.html" class="app-name">Mind<strong>Flip</strong>Out</a>
+    <a href="mindshoutout.html" class="app-name">Mind<strong>Shout</strong>Out</a>
+    <a href="mindbackyard.html" class="app-name">Mind<strong>Backyard</strong></a>
+
+    <div class="submenu-group-label">— 멘탈 리셋 —</div>
+    <a href="mindzoneout.html" class="app-name">Mind<strong>Zone</strong>Out</a>
+    
+    <div class="submenu-group-label">— 앱 차단 —</div>
+    <a href="mindbackout.html" class="app-name">Mind<strong>Back</strong>Out</a>
+
+  </div>
+</div>
+
+<!-- HOW TO -->
+<div class="mb-dropdown">
+  <a href="#" class="mb-parent mb-highlight-blue">How To</a>
+  <div class="mb-submenu">
+    <a href="how-to-mindflipout.html" class="app-name">Mind<strong>Flip</strong>Out 사용 방법</a>
+    <a href="how-to-mindflipout-advanced.html" class="app-name">Mind<strong>Flip</strong>Out 사용 방법 – 고급편</a>
+    <!-- <a href="how-to-mindshoutout.html" class="app-name">Mind<strong>Shout</strong>Out</a>
+    <a href="how-to-mindzoneout.html" class="app-name">Mind<strong>Zone</strong>Out</a>
+    <a href="how-to-mindbackout.html" class="app-name">Mind<strong>Back</strong>Out</a>
+    <a href="mindbackyard.html" class="app-name">Mind<strong>Backyard</strong></a>
+    <a href="mindentry.html" class="app-name">Mind<strong>Entry</strong></a> -->
+  </div>
+</div>
+
+<div class="mb-dropdown">
+<a href="#" class="mb-parent">OS</a>
+<div class="mb-submenu">
+<a href="mental-background-os.html">Mental Background OS</a>
+<a href="architecture.html">Architecture</a>
+<div class="submenu-group-label">— 기반 —</div>
+<a href="mindeaseout.html">MindEaseOut</a>
+<a href="mindblank.html">MindBlank</a>
+<a href="mindprecog.html">MindPreCog</a>
+<div class="submenu-group-label">— 멘탈 내비게이션 —</div>
+<a href="mental-navigation.html">Mental Navigation</a>
+<a href="stateful-mental-steps.html">Stateful Mental Steps</a>
+<a href="adaptive-navigation.html">Adaptive Navigation</a>
+<a href="thought-space.html">생각 공간</a>
+<a href="hallway-mode.html">Hallway Mode</a>
+<a href="mindanchor.html">MindAnchor</a>
+<div class="submenu-group-label">— 현실 —</div>
+<a href="cross-dimensional-handshake.html">Cross-Dimensional Handshake</a>
+      </div>
+    </div>
+    
+  <!-- MENTAL STEPS -->
+  <div class="mb-dropdown">
+    <a href="#" class="mb-parent mb-highlight">Mental Steps</a>
+    <div class="mb-submenu">
+      <a href="mental-steps.html">Mental Steps</a>
+      <a href="steps-library.html">Steps Library</a>
+<a href="mental-steps-everyday.html">일상생활과 그 너머를 위한 Mental Steps</a>
+<a href="religious-rituals.html">종교 의식을 위한 Mental Steps</a>
+    </div>
+  </div>
+
+    <div class="mb-dropdown">
+    <a href="faq.html" class="mb-parent">자주 묻는 질문</a>
+    </div>
+<div class="mb-dropdown">
+    <a href="#" class="mb-parent">언론 및 배경 정보</a>
+      <div class="mb-submenu">
+      <a href="press-background.html">언론 및 배경 정보</a>
+      <a href="philosophy.html">철학</a>
+      </div>
+</div>
+</div>
+  
+    <div class="mb-menu-lang">
+    <a href="/mindnavigator.html">English</a>
+    <a href="/jp/mindnavigator.html">日本語</a>
+    <a href="/de/mindnavigator.html">Deutsch</a>
+    <a href="/ko/mindnavigator.html" aria-current="true">한국어</a>
+    <a href="/fr/mindnavigator.html">Français</a>
+    <a href="/es/mindnavigator.html">Español</a>
+    <a href="/pt-br/mindnavigator.html">Português (Brasil)</a>
+    </div>
+  </div>
+  </nav>
+</div>
+
+<div class="page">
+  <div class="app-info">
+    <img
+      src="../image/MB_ME_Icon_1024-rounded.png"
+      data-light="../image/MB_ME_Icon_1024-rounded.png"
+      data-dark="../image/MB_ME_Icon_INV_1024-rounded.png"
+      alt="MindNavigator 아이콘"
+      class="app-icon">
+
+    <div>
+      <h1 class="app-name">Mind<strong>Navigator</strong></h1>
+      <div class="app-meta">앱 크기: 약 8.9 MB</div>
+
+      <div class="app-badge">
+        <a href="https://apps.apple.com/app/id6760157253" target="_blank" rel="noopener noreferrer">
+          <img
+            src=../image/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+            data-light="../image/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+            data-dark="../image/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg"
+            alt="App Store에서 다운로드">
+        </a>
+        <div class="badge-caption">App Store에서 이용 가능</div>
+      </div>
+
+<p>어디로 가고 싶은지 알고 있습니다. 하지만 마음을 그곳으로 향하게 하는 일은 또 다른 문제일 수 있습니다.</p>
+
+<p>
+<strong>마음을 위한 GPS.</strong> MindEntry가 <span class="app-name">Mind<strong>Navigator</strong></span>로 새롭게 바뀌었습니다. MINDBEBOP의 중심에 있는 멘탈 내비게이션 앱입니다. Mental Destination을 선택하고 다음 행동을 시작하며 경로를 조정해 보세요.
+</p>
+
+<div class="divider"></div>
+
+<h2>MindNavigator란?</h2>
+
+<p>
+멘탈 내비게이션은 저녁에 업무에서 주의를 돌리거나 막막할 때 첫 행동을 찾는 등 전환이 필요한 순간에 도움을 줄 수 있습니다. 멘탈 스텝을 통해 한 번에 한 가지씩 행동을 시도하고 무엇이 도움이 되는지 알아볼 수 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>사용 방법</h2>
+
+<ul>
+  <li><strong>시작 위치</strong>를 기록하거나 저장된 시작 위치를 사용합니다.</li>
+  <li><strong>Mental Destination</strong>을 선택합니다.</li>
+  <li><strong>멘탈 스텝</strong> 세트를 선택하거나 만들고 한 번에 한 스텝씩 진행합니다.</li>
+  <li>진행하면서 <strong>현재 위치</strong>를 확인합니다. <strong>나중에 계속하기</strong>로 일시 중지하고 멈춘 곳에서 다시 시작할 수 있습니다.</li>
+</ul>
+
+<p class="muted">
+멘탈 내비게이션에는 고정된 경로가 필요하지 않습니다. 다음 행동, 경로, 관점 또는 Mental Destination은 진행 중에 바뀔 수 있습니다.
+</p>
+
+
+<div class="screenshot-grid" style="
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin: 24px 0;
+  align-items: start;
+">
+  <img
+    src="../image/MindEntry_1of2.png"
+    alt="MindNavigator 앱 스크린샷"
+    style="
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    ">
+
+  <img
+    src="../image/MindEntry_2of2.png"
+    alt="MindNavigator 앱 스크린샷"
+    style="
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    ">
+</div>
+
+<h2>멘탈 내비게이션</h2>
+
+<p>
+<strong>시작 위치</strong>(Point A)는 시작할 때 자신이 있는 곳을 나타냅니다. <strong>현재 위치</strong>는 지금 있는 곳이며 스텝을 진행하면서 바뀔 수 있습니다. <strong>Mental Destination</strong>(Point B)은 자신이 선택한 목적지입니다.
+</p>
+
+<blockquote>
+<strong>시작 위치</strong> → 멘탈 스텝 → <strong>Mental Destination</strong>
+</blockquote>
+
+<p>
+목적지는 미뤄 두었던 문서를 열거나 퇴근 후 저녁 식사로 주의를 돌리는 것처럼 구체적일 수도 있습니다. <strong>다음 행동</strong>은 지금 있는 곳에서 발견할 수 있는 가장 작은 행동입니다.
+</p>
+
+<p>
+<a href="mental-navigation.html">멘탈 내비게이션 알아보기 →</a>
+</p>
+
+<div class="divider"></div>
+
+<h2>일상의 순간들</h2>
+
+<p>
+상황에 따라 필요한 관계 맺기 방식이나 경로가 다를 수 있습니다.
+</p>
+
+<ul>
+  <li>반복되는 생각 → <span class="app-name">Mind<strong>Flip</strong>Out</span>으로 다른 관점에서 바라보기</li>
+  <li>나중에 기억하고 싶은 일 → <span class="app-name">Mind<strong>Shout</strong>Out</span>으로 다시 돌아올 다른 시간 마련하기</li>
+  <li>자극을 줄이고 싶을 때 → <span class="app-name">Mind<strong>Zone</strong>Out</span>에 들어가기</li>
+  <li>디지털 방해 요소 → <span class="app-name">Mind<strong>Back</strong>Out</span>으로 일시적으로 거리 두기</li>
+  <li>불안정한 주의 → <span class="app-name">Mind<strong>Backyard</strong></span>의 무한 복도를 지나가기</li>
+  <li>자리를 마련해 주고 싶은 생각 → <span class="app-name">Mind<strong>Backyard</strong></span>의 생각 공간에 놓기</li>
+</ul>
+
+<p>
+이는 가능한 방법들이지 정해진 처방이 아닙니다. 같은 생각도 상황에 따라 다른 경로를 따라갈 수 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>멘탈 스텝</h2>
+
+<p>
+어떤 멘탈 내비게이션에는 한 번 이상의 행동이 필요합니다.
+</p>
+
+<p>
+<span class="app-name">Mind<strong>Navigator</strong></span>에서는 멘탈 스텝을 만들고 실행하고 공유하고 가져오고 다시 사용할 수 있습니다.
+</p>
+
+<p>
+멘탈 스텝은 현실에서의 일상적인 행동과 지원되는 MINDBEBOP 도구를 결합하여 경로가 앱과 일상생활 사이를 오갈 수 있도록 합니다.
+</p>
+
+<p>
+각 스텝에서는 지침 따르기, 질문에 답하기, 선택하기, 직접 스텝 작성하기 또는 다른 MINDBEBOP 앱 사용하기 등을 요청할 수 있습니다. QR 코드나 간결한 MER1 텍스트를 사용하여 세트를 공유하고 가져올 수 있습니다.
+</p>
+
+<p>
+전체 경로를 한꺼번에 의식하고 있을 필요는 없습니다. <span class="app-name">Mind<strong>Navigator</strong></span>는 내비게이션을 한 번에 한 스텝씩 제시할 수 있습니다.
+</p>
+
+<p class="muted">
+멘탈 스텝 세트는 가능한 경로이지 의무가 아닙니다. 경로가 더 이상 도움이 되지 않으면 내비게이션을 바꿀 수 있습니다.
+</p>
+
+<p>
+<a href="mental-steps.html">멘탈 스텝 알아보기 →</a>
+</p>
+
+<div class="divider"></div>
+
+<h2>생각 블록과 멘탈 스텝</h2>
+
+<p>
+멘탈 내비게이션이 항상 <span class="app-name">Mind<strong>Navigator</strong></span> 안에서 시작되는 것은 아닙니다.
+</p>
+
+<p>
+생각 공간에서는 선택한 생각이 아직 어떤 목적지도 갖지 않은 상태에서 계속 남아 있는 <strong>생각 블록</strong>으로 존재할 수 있습니다.
+</p>
+
+<p>
+생각 블록을 하나 이상의 저장된 멘탈 스텝 세트와 연결할 수도 있습니다.
+</p>
+
+<p>
+이러한 연결을 통해 생각을 과제나 활성화된 내비게이션으로 만들 필요 없이 가능한 경로를 계속 마련해 둘 수 있습니다.
+</p>
+
+<p>
+연결된 멘탈 스텝 중 하나를 선택하면 <span class="app-name">Mind<strong>Backyard</strong></span>에서 그 경로를 <span class="app-name">Mind<strong>Navigator</strong></span>로 전달하여 멘탈 스텝을 시작할 수 있습니다.
+</p>
+
+<blockquote>
+생각 블록 <br><br> ↓ <br><br> 가능한 멘탈 스텝 <br><br> ↓ <br><br> <strong>직접 경로 선택</strong> <br><br> ↓ <br><br> <span class="app-name">Mind<strong>Navigator</strong></span>
+</blockquote>
+
+<p>
+내비게이션 중에 생각 블록을 만들 수도 있습니다. <strong>MindBackyard</strong> 스텝에서 <strong>열기 위치</strong>를 <strong>생각 공간</strong>으로 설정하고 <strong>생각 블록 만들기</strong>를 활성화합니다. <strong>현재 생각</strong>을 단일 블록으로 전송하거나 관련 메모를 각자의 역할을 유지한 채 함께 전송할 수 있습니다. 전송할 생각이 없다면 MindBackyard를 열기 전에 작성할 수 있습니다.
+</p>
+
+<p class="muted">
+생각에 목적지가 생기기 전에 자리가 생길 수 있습니다. 가능한 경로는 의무가 아닙니다.
+</p>
+
+<p>
+<a href="thought-space.html">생각 공간 알아보기 →</a>
+</p>
+
+<div class="divider"></div>
+
+<h2>적응형 내비게이션(Adaptive Navigation)</h2>
+
+<p>
+멘탈 내비게이션은 처음 계획했던 경로를 그대로 따라야 하는 것이 아닙니다.
+</p>
+
+<p>
+움직이는 동안 현재 위치가 바뀝니다. 처음에는 적절했던 행동이 더 이상 지금의 올바른 다음 행동이 아닐 수 있습니다.
+</p>
+
+<p>
+경로를 바꾸거나 다른 MINDBEBOP 도구를 사용하거나 다음 행동의 규모를 줄이거나 Mental Destination 자체를 바꿀 수 있습니다.
+</p>
+
+<p>
+같은 Mental Destination을 유지하면서 그곳에 이르는 방법을 바꾸거나, 상황의 변화에 맞춰 새로운 목적지를 선택할 수 있습니다.
+</p>
+
+<p class="muted">
+경로는 내비게이션을 지원하기 위한 것입니다. 내비게이션은 경로를 따르기 위해 존재하는 것이 아닙니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>Hallway Mode</h2>
+
+<p>
+Hallway Mode는 멘탈 스텝 사이를 공간적으로 이동하는 방식입니다.
+</p>
+
+<p>
+다음 스텝을 즉시 표시하는 대신 스텝 사이에 무한 복도를 지나는 간단한 움직임을 넣을 수 있습니다. 앞으로 나아가 다음 문을 찾고 열어서 계속 진행합니다.
+</p>
+
+<p>
+복도를 지나는 과정 자체가 한 행동에서 다음 행동으로 전환하는 과정의 일부가 될 수 있습니다.
+</p>
+
+<p class="muted">
+멘탈 스텝 자체를 바꿀 필요는 없습니다. Hallway Mode는 스텝 사이를 이동하는 방식을 바꿉니다.
+</p>
+
+<div class="divider"></div>
+
+
+<h2>상태 유지형 멘탈 스텝(Stateful Mental Steps)</h2>
+
+<p>
+일부 멘탈 스텝은 실행 중에도 상황에 맞게 조정될 수 있습니다.
+</p>
+
+<p>
+지금 무엇이 중요한지 물은 다음, 그 응답을 진행 중인 내비게이션에 사용할 수 있습니다.
+</p>
+
+<p>
+이를 통해 가능한 모든 상황에 대해 별도의 버전을 만들 필요 없이 같은 멘탈 스텝 세트가 서로 다른 순간에 대응할 수 있습니다.
+</p>
+
+<p class="muted">
+실행 중 입력한 응답은 기기에 남으며 원본 멘탈 스텝에 다시 기록되지 않습니다.
+</p>
+
+<div class="divider"></div>
+
+
+<h2>The First Move</h2>
+
+<p>
+The First Move는 가고 싶은 곳은 알지만 시작하기 어렵게 느껴질 때를 위한 멘탈 스텝 세트입니다.
+</p>
+
+<p>
+과제 전체를 완료하도록 요구하는 대신, 지금 가능하다고 느껴지는 가장 작은 행동으로 내비게이션의 범위를 좁힙니다.
+</p>
+
+<blockquote>
+<strong>현재 위치</strong> <br><br> ↓ <br><br> <strong>가장 작은 다음 행동</strong>
+</blockquote>
+
+<p>
+목표는 과제 완료가 아닙니다.
+</p>
+
+<p>
+목표는 움직이기 시작하는 것입니다.
+</p>
+
+<p class="muted">
+The First Move는 MindShoutOut에서 돌아온 생각이나 MindBackOut의 First Move Unlock 세션 등 MINDBEBOP 전반에서 사용됩니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>멘탈 스텝 중 앱 차단</h2>
+
+<p>
+호환되는 멘탈 스텝은 내비게이션이 진행되는 동안 <span class="app-name">Mind<strong>Back</strong>Out</span>을 사용해 선택한 앱과 일시적으로 거리를 둘 수 있습니다.
+</p>
+
+<p>
+멘탈 스텝 중 앱 차단이 시작되면 내비게이션의 지원되는 구간에서 선택한 앱을 차단할 수 있습니다. 보호가 끝나면 해당 제한이 해제됩니다.
+</p>
+
+<p>
+설정은 멘탈 스텝 세트에 속하므로 서로 다른 멘탈 스텝 세트에서 서로 다른 앱 차단 설정을 사용할 수 있습니다.
+</p>
+
+<p class="muted">
+멘탈 스텝 중 앱 차단에는 MindBackOut이 필요합니다. 선택한 멘탈 내비게이션을 지원하기 위한 기능이지 <span class="app-name">Mind<strong>Navigator</strong></span>를 생산성 또는 할 일 관리 앱으로 만들기 위한 것이 아닙니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>MindAnchor</h2>
+
+<p>
+멘탈 내비게이션에서 의미 있는 지점에 도달했을 때 그 경험에서 무언가를 남기고 싶을 수도 있습니다.
+</p>
+
+<p>
+<strong>MindAnchor</strong>는 그 도달과 관련된 사진, 단어 또는 기타 지원되는 기록을 선택적으로 간직할 수 있는 방법을 제공합니다.
+</p>
+
+<p>
+목적지에 도달했다고 해서 원래의 생각이 사라졌거나 영구적으로 해결되었거나 다시 돌아오지 않는다는 뜻은 아닙니다.
+</p>
+
+<p>
+MindAnchor는 그저 마음이 도달한 곳에서 무언가를 간직할 수 있게 해줍니다.
+</p>
+
+<p class="muted">
+Anchor가 이후의 내비게이션에 어떤 영향을 줄 수 있는지 MINDBEBOP은 계속 탐구하고 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>MindBlank</h2>
+
+<p>
+<span class="app-name">MindBlank</span>는 지원되는 상황에서 MINDBEBOP과 적극적으로 상호 작용하지 않았던 시간을 수동적으로 보여 주는 기능입니다.
+</p>
+
+<p>
+점수, 연속 기록, 진단 또는 성과 지표가 아닙니다.
+</p>
+
+<p>
+그동안 마음이 정말 비어 있었는지 또는 어떤 생각을 했는지 알 수 있다고 주장하지 않습니다.
+</p>
+
+<p>
+<strong>Blank Map</strong>은 MindBlank 시간에 간단한 시각적 표현을 더합니다. 알려진 것은 MindBlank 시간대뿐입니다. 그 외의 모든 것은 시각적 노이즈로 남습니다.
+</p>
+
+<p class="muted">
+멘탈 스텝이 실행 중일 때는 MindBlank가 숨겨져 현재 스텝에 주의를 기울일 수 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>MindPreCog</h2>
+
+<p>
+<span class="app-name">MindPreCog</span>는 <span class="app-name">Mind<strong>Navigator</strong></span> 또는 다른 MINDBEBOP 도구를 사용하고 싶을 수 있는 선택한 시간이나 지원되는 이벤트에 맞춰 간단한 알림을 제공합니다.
+</p>
+
+<p>
+아침, 취침 시간, 매주 또는 이벤트에 기반한 알림을 사용할 수 있습니다.
+</p>
+
+<p>
+캘린더에 기반한 알림은 선택한 회의, 업무 시간 또는 사교 활동 전에 <span class="app-name">Mind<strong>Zone</strong>Out</span>을 열 수도 있습니다.
+</p>
+
+<p class="muted">
+MindPreCog는 예측이나 분석이 아닙니다. 간단한 알림 시스템입니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>온디바이스 인텔리전스</h2>
+
+<p>
+기기에서 이용할 수 있는 경우 <span class="app-name">Mind<strong>Navigator</strong></span>는 간단한 텍스트 분류나 멘탈 스텝 설명 등 지원되는 도움을 위해 Apple의 온디바이스 언어 모델을 사용할 수 있습니다.
+</p>
+
+<p class="muted">
+이러한 온디바이스 모델을 사용하면 생각의 내용을 외부 모델에서 처리하기 위해 MINDBEBOP으로 전송하지 않고 기기에서 처리합니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>MINDBEBOP 앱 간 연동</h2>
+
+<p>
+<span class="app-name">Mind<strong>Navigator</strong></span>는 기기에 설치된 다른 MINDBEBOP 앱을 통해 멘탈 내비게이션을 계속 진행할 수 있습니다.
+</p>
+
+<ul>
+  <li><span class="app-name">Mind<strong>Flip</strong>Out</span>: 다른 관점 탐색</li>
+  <li><span class="app-name">Mind<strong>Shout</strong>Out</span>: 생각이 돌아올 다른 시간 마련</li>
+  <li><span class="app-name">Mind<strong>Zone</strong>Out</span>: 자극이 적은 환경</li>
+  <li><span class="app-name">Mind<strong>Back</strong>Out</span>: 선택한 앱과 일시적으로 거리 두기 및 멘탈 스텝 중 앱 차단</li>
+  <li><span class="app-name">MindEaseOut</span>: 시간을 활용해 생각 내려놓기</li>
+  <li><span class="app-name">Mind<strong>Backyard</strong></span>: 무한 복도와 생각 공간</li>
+</ul>
+
+<p>
+<strong>MindFlipOut</strong> 스텝에서는 <strong>관찰자 모드</strong>를 사용해 주변에서 일어나는 일과 마음속에서 일어나는 일을 나란히 볼 수 있고, <strong>미러 모드</strong>를 사용해 눈앞에 보이는 것과 자신이 선택하여 상상하는 장면을 나란히 볼 수 있습니다. 스텝 카드와 질문에는 선택한 모드에 맞는 표현이 사용됩니다. 두 모드는 바딤 젤란드의 저서 <em>『여사제 타프티』</em>에서 영감을 얻었습니다.
+</p>
+
+<p>
+MindFlipOut에서 시작할 수도 있습니다. About에서 <strong>멘탈 스텝 저장 및 실행</strong>을 활성화하고 저장된 세트를 선택하세요. 응답을 저장할 때 해당 버튼을 사용하면 저장한 메모를 <strong>현재 생각</strong>으로 하여 MindNavigator에서 세트를 시작할 수 있습니다.
+</p>
+
+<p>
+필요한 앱이 설치되어 있지 않다면 <span class="app-name">Mind<strong>Navigator</strong></span>가 앱 설치 과정을 안내할 수 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>MINDBEBOP Access</h2>
+
+<p>
+<span class="app-name">Mind<strong>Navigator</strong></span>에서 멘탈 스텝의 생성, 편집, 공유, 가져오기 및 수동 실행을 무료로 이용할 수 있습니다.
+</p>
+
+<p>
+MINDBEBOP Access를 이용하면 멘탈 스텝 저장 용량 확장, 정리, 일정 설정, 다중 실행, 최근 기록, Mind Detox 멘탈 스텝 및 지원되는 AI 경로 안내 기능을 사용할 수 있습니다.
+</p>
+
+<div class="divider"></div>
+
+<h2>Cross-Dimensional Handshake</h2>
+
+<p>
+<span class="app-name">Mind<strong>Navigator</strong></span>와 다른 MINDBEBOP 앱 간 이동은 대부분 기기 내에서 이루어집니다.
+</p>
+
+<p>
+통신이 MINDBEBOP과 외부 세계의 경계를 넘을 때 MINDBEBOP은 이를 <strong>Cross-Dimensional Handshake</strong>라고 부릅니다.
+</p>
+
+<p>
+<strong>MindEvent</strong>는 수신 방향입니다. 외부 세계에서 발생한 지원되는 이벤트가 MINDBEBOP에 들어올 수 있습니다.
+</p>
+
+<p>
+발신 방향에서는 지원되는 멘탈 스텝 수명 주기 이벤트를 구조화된 메타데이터 형태로 사용자가 명시적으로 설정한 외부 HTTPS 대상에 전송할 수 있습니다.
+</p>
+
+<p>
+발신 Cross-Dimensional Handshake는 <strong>생각이 아니라 이벤트</strong>를 전송합니다. 발신 Cross-Dimensional Handshake에는 사용자가 작성한 텍스트가 포함되지 않습니다.
+</p>
+
+<p>
+<a href="mindevent-api.html">MindEvent 알아보기 →</a>
+</p>
+
+<div class="divider"></div>
+
+<h2>개인정보 보호를 고려한 설계</h2>
+
+<p>
+<span class="app-name">Mind<strong>Navigator</strong></span>는 생각을 수집하기 위해서가 아니라 생각을 탐색하는 여정을 돕기 위해 설계되었습니다.
+</p>
+
+<p>
+멘탈 스텝, Mental Destination, MindAnchor, 실행 중 입력한 응답, 메모 및 사용자가 만든 기타 생각 관련 콘텐츠는 발신 Cross-Dimensional Handshake를 통해 전송되지 않습니다.
+</p>
+
+<p>
+명시적으로 공유하거나 내보내기로 선택하는 경우, 해당 동작은 이벤트만 전송하는 발신 Handshake와 별개의 동작입니다.
+</p>
+
+<p>
+MINDBEBOP이 생각의 의미나 마음이 어디로 향해야 하는지를 결정할 필요는 없습니다.
+</p>
+
+<p>
+Mental Destination은 당신의 것입니다.
+</p>
+
+<p>
+당신의 마음은 당신의 것입니다.
+</p>
+
+<hr class="rule">
+
+<div class="quiet-note">
+  <p><strong>무엇이 당신을 여기로 이끌었나요?</strong></p>
+  <p>짧은 메모 한 줄이면 충분합니다.</p>
+  <p>
+    <a href="mailto:support@mindbebop.com?subject=What%20brought%20me%20here">
+      support@mindbebop.com
+    </a>
+  </p>
+</div>
+
+<div style="margin-top:60px; opacity:0.7; font-size:0.9rem;">
+<p class="copyright">
+      Copyright © 2026 MINDBEBOP — All rights reserved.
+</p>
+</div>
+</div>
+
+<script>
+(function () {
+  function applyDarkImages(isDark) {
+    document.querySelectorAll('img[data-dark]').forEach(img => {
+      img.src = isDark
+        ? img.getAttribute('data-dark')
+        : img.getAttribute('data-light') || img.src;
+    });
+  }
+
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  applyDarkImages(media.matches);
+  media.addEventListener('change', e => applyDarkImages(e.matches));
+})();
+</script>
+
+<script>
+(() => {
+  const btn = document.querySelector('.mb-hamburger');
+  const menu = document.querySelector('.mb-menu');
+  if (!btn || !menu) return;
+
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    menu.setAttribute('aria-hidden', String(open));
+    document.body.style.overflow = open ? '' : 'hidden';
+  });
+
+  menu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      btn.setAttribute('aria-expanded', 'false');
+      menu.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+</script>
+</body>
+</html>
